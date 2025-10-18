@@ -1,0 +1,28 @@
+body {
+  background: #000000;
+  text-align: center;
+  color: #ffffff;
+}
+
+#contenedor {
+  display: grid;
+  grid-template-columns: repeat(7, 80px);
+  grid-auto-rows: 60px;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 40px;
+}
+
+.celda {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.s { background: #7b42f5; }   /* morado */
+.p { background: #4b8cff; }   /* azul */
+.d { background: #3fd36b; }   /* verde */
+.f { background: #ff4040; }   /* rojo */
+
