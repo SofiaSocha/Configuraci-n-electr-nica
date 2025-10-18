@@ -1,4 +1,4 @@
-// Matriz de niveles (filas = niveles, columnas = tipos de orbital)
+
 const matriz = [
   ["1s^2", "", "", "", "", "", ""],
   ["2s^2", "2p^6", "", "", "", "", ""],
@@ -9,16 +9,15 @@ const matriz = [
   ["7s^2", "7p^6", "7d^10", "7f^14", "", "", ""]
 ];
 
-// Colores según tipo de orbital (s, p, d, f)
+
 function tipoOrbital(valor) {
   if (valor.includes("s")) return "s";
   if (valor.includes("p")) return "p";
   if (valor.includes("d")) return "d";
   if (valor.includes("f")) return "f";
-  return "vacia";
 }
 
-// Crear visualmente el diagrama
+
 const contenedor = document.getElementById("contenedor");
 
 for (let i = 0; i < matriz.length; i++) {
@@ -30,3 +29,4 @@ for (let i = 0; i < matriz.length; i++) {
     contenedor.appendChild(div);
   }
 }
+
